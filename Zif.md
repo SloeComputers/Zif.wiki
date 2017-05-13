@@ -19,3 +19,9 @@ Depends on gcc built for arm-linux-gnueabihf and a set of headers and static run
 Not supported. (and not interested)
 
 ## How to run
+
+## Coding style
+
+The source is C++ but has the following non-typical for C++ features ...
+* All memory is statically or stack allocated i.e. no new/delete, direct or hidden
+* Use of <cstdio>
