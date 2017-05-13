@@ -24,4 +24,4 @@ Not supported. (and not interested)
 
 The source is C++ but has the following non-typical for C++ features ...
 * All memory is statically or stack allocated i.e. no new/delete, direct or hidden
-* Use of <cstdio>
+* Use of C style stdio API
