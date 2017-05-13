@@ -19,16 +19,3 @@ Depends on gcc built for arm-linux-gnueabihf and a set of headers and static run
 Not supported. (and not interested)
 
 ## How to run
-
-'NAME
-        Zif - Z-code engine for IF
-
-SYNOPSIS
-        zif [options] [Z-file]
-
-OPTIONS
-        -v, --version         Display version information
-        -h, --help            Display this help
-        -d, --debug           Report extra debug information
-        -c, --config          Config file
-        -t, --term            Use the parent terminal'
