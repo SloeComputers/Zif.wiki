@@ -4,9 +4,11 @@ This application is currently alpha quality. It has been built and seen to run o
 
 ## How to build
 
+The application is built using the SConstruct file in the top level directory. Before building the SConstruct file should be edited to uncomment the intended target platform.
+
 ### Linux and macOS
 
-Depends on SDL2. An installation of SDL2 header and library files is assumed to be in /use/local.
+Depends on SDL2. An installation of SDL2 header and library files is assumed to be in /use/local/include and /usr/local/lib respectively.
 
 ### Kindle3
 
